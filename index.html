@@ -1031,6 +1031,142 @@
     margin: 0;
 }
 
+/* =================================
+   NEW PORTFOLIO DESIGN THEME
+================================= */
+
+:root {
+    --primary: #7041c5;
+    --secondary: #9b72e8;
+    --accent: #c4a8ff;
+    --dark: #17152b;
+    --text: #38354b;
+    --background: #f7f5ff;
+    --white: #ffffff;
+}
+
+/* MAIN BACKGROUND */
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+/* SECTION HEADINGS */
+
+.section-title {
+    color: var(--dark);
+    font-size: 34px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.section-subtitle {
+    color: #77718b;
+    line-height: 1.8;
+    text-align: center;
+}
+
+/* SECTION SPACING */
+
+section {
+    padding: 85px 20px;
+}
+
+/* CARDS */
+
+.project-card,
+.skill-card,
+.about-box,
+.education-card,
+.certification-card,
+.experience-card,
+.leadership-card,
+.contact-box,
+.capability-card,
+.stat-card {
+    border: 1px solid #eee8ff;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(65, 39, 120, 0.07);
+    transition: all 0.3s ease;
+}
+
+/* CARD HOVER */
+
+.project-card:hover,
+.skill-card:hover,
+.education-card:hover,
+.certification-card:hover,
+.capability-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 35px rgba(65, 39, 120, 0.13);
+}
+
+/* BUTTONS */
+
+.btn-primary {
+    background: linear-gradient(
+        135deg,
+        #7041c5,
+        #a47be9
+    );
+    color: white;
+    border: none;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(112, 65, 197, 0.25);
+}
+
+/* SKILL TAGS */
+
+.skill {
+    background: #f0eaff;
+    color: #7041c5;
+    border-radius: 20px;
+    padding: 9px 15px;
+    font-weight: 600;
+}
+
+/* IMAGES */
+
+.project-image {
+    border-radius: 12px;
+}
+
+/* FOOTER */
+
+.site-footer {
+    background: #17152b;
+    color: white;
+}
+
+.site-footer p,
+.site-footer h3 {
+    color: white;
+}
+
+.site-footer a {
+    color: #d3bdff;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    section {
+        padding: 55px 16px;
+    }
+
+    .section-title {
+        font-size: 27px;
+    }
+
+}
 </style>
 
 </head>
